@@ -1,3 +1,5 @@
+[English](README.md) | [Українська](README.uk.md) | [Español](README.es.md) | [Français](README.fr.md)
+
 # sunshine-preflight
 
 Read-only checks that must hold before a system update: not booted from a restore point, free space, pacman lock, package database, keyring
