@@ -1,6 +1,6 @@
 # Maintainer: tak0dan
 pkgname=sunshine-preflight
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
 pkgdesc="Checks before a system update (space, lock, keyring, NVIDIA/kernel match, power, network) with a sleep inhibitor"
 arch=('any')
